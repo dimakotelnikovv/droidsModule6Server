@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ServerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-01T14:28:49.776Z" hostname="DESKTOP-O58UAO1" time="0.651">
+  <properties/>
+  <testcase name="test root endpoint" classname="com.example.ServerTest" time="0.651"/>
+  <system-out><![CDATA[17:28:50.123 [DefaultDispatcher-worker-1 @call-context#2] INFO  ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+17:28:50.347 [DefaultDispatcher-worker-1 @call-context#2] INFO  ktor.test - Application started in 0.235 seconds.
+17:28:50.347 [DefaultDispatcher-worker-1 @call-context#2] INFO  ktor.test - Application started: io.ktor.server.application.Application@7b78c603
+17:28:50.350 [DefaultDispatcher-worker-3 @coroutine#4] INFO  ktor.test - Responding at http://localhost:80
+17:28:50.350 [DefaultDispatcher-worker-3 @coroutine#4] INFO  ktor.test - Responding at https://localhost:443
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
